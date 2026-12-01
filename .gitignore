@@ -1,0 +1,12 @@
+# Build output
+vmtrace
+short-loop
+short-loop.o
+*.o
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake
+build/
